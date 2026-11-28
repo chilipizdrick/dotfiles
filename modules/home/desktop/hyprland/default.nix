@@ -18,8 +18,6 @@
 
   home.packages = [
     pkgs.hyprpicker
-    pkgs.kdePackages.ark
-    pkgs.kdePackages.dolphin
     pkgs.libnotify
     pkgs.procps
     pkgs.uwsm

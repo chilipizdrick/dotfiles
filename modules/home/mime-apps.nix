@@ -16,7 +16,7 @@
 
       "x-scheme-handler/spotify" = "spotify.desktop";
 
-      "inode/directory" = "org.kde.dolphin.desktop";
+      "inode/directory" = "dev.noctalia.luciole.desktop";
 
       "application/pdf" = "org.pwmt.zathura.desktop";
       "application/doc" = "onlyoffice-desktopeditors.desktop";

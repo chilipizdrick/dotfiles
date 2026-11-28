@@ -221,7 +221,7 @@ hl.bind("ALT + SPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
 hl.bind("SUPER + V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"))
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd("alacritty"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("helium-browser"))
-hl.bind("SUPER + E", hl.dsp.exec_cmd("dolphin"))
+hl.bind("SUPER + E", hl.dsp.exec_cmd("luciole"))
 hl.bind("SUPER + T", hl.dsp.exec_cmd("Telegram"))
 
 hl.bind("SUPER + ALT + T", function()
@@ -239,7 +239,7 @@ hl.bind("SUPER + ALT + T", function()
       },
     })
   else
-    hl.dispatch(hl.dsp.exec_cmd("hyprctl reload"))
+    hl.dispatch(hl.dsp.reload_config())
   end
 end)
 
