@@ -5,6 +5,8 @@
 }: {
   time.timeZone = "Europe/Moscow";
 
+  services.gvfs.enable = true;
+
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
   programs.nix-ld.enable = true;
