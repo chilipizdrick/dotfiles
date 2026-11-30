@@ -1,4 +1,9 @@
 {
+  hardware.opentabletdriver = {
+    enable = true;
+    daemon.enable = true;
+  };
+
   services.libinput.enable = true;
 
   networking.networkmanager.enable = true;
