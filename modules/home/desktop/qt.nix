@@ -1,8 +1,5 @@
 {pkgs, ...}: {
-  home.packages = [
-    pkgs.kdePackages.breeze
-    pkgs.kdePackages.breeze-icons
-  ];
+  home.sessionVariables.PLASMA_INTEGRATION_USE_PORTAL = "1";
 
   qt = {
     enable = true;

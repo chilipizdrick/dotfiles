@@ -57,10 +57,8 @@ fn run_inner_loop(stream: UnixStream) -> AnyErrResult<()> {
             continue;
         };
 
-        if let Event::OpenWindow {
-            window_class: "discord",
-            ..
-        } = event
+        if let Event::OpenWindow { window_class, .. } = event
+            && window_class.contains("discord")
             && let Err(e) = start_easyeffects_if_not_running()
         {
             eprintln!("[ERROR] could not start easyeffects: {e}")

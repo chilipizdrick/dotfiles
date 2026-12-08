@@ -11,7 +11,6 @@
     environment.systemPackages = [(pkgs.btop.override {rocmSupport = true;})];
     services.displayManager.noctalia-greeter.settings.output.scale = 1.6;
     services.upower.enable = true;
-    services.thermald.enable = true;
 
     home-manager.users.alex = {
       xresources.properties."Xft.dpi" = 154;

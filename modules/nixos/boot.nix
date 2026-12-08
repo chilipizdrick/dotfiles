@@ -1,5 +1,6 @@
 {
-  boot.kernelParams = ["quiet" "loglevel=3" "systemd.show_status=auto" "rd.udev.log_level=3"];
+  boot.kernelParams = ["quiet" "systemd.show_status=auto" "rd.udev.log_level=3"];
+  boot.consoleLogLevel = 3;
 
   boot.loader = {
     timeout = 0;

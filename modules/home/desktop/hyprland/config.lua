@@ -247,7 +247,7 @@ hl.bind(
   "SUPER + S",
   hl.dsp.exec_cmd("spotify --enable-features=UseOzonePlatform --ozone-platform=wayland")
 )
-hl.bind("SUPER + D", hl.dsp.exec_cmd("discord"))
+hl.bind("SUPER + D", hl.dsp.exec_cmd("discord-phoenix"))
 hl.bind(
   "SUPER + CTRL + C",
   hl.dsp.exec_cmd(

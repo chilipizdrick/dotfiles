@@ -1,4 +1,5 @@
 {
+  networking.nftables.enable = true;
   networking.firewall = {
     enable = true;
     allowedTCPPorts = [25565 34197];

@@ -5,10 +5,11 @@
 }: {
   time.timeZone = "Europe/Moscow";
 
+  programs.fish.enable = true;
+
   services.gvfs.enable = true;
-
   boot.kernelPackages = pkgs.linuxPackages_latest;
-
+  services.gnome.gnome-keyring.enable = true;
   programs.nix-ld.enable = true;
   security.polkit.enable = true;
 
@@ -16,19 +17,12 @@
   hardware.i2c.enable = true;
 
   # Limit max size of systemd journal
-  services.journald.settings.Journal.SystemMaxUse = "100M";
+  services.journald.settings.Journal.SystemMaxUse = "500M";
 
   services.speechd.enable = lib.mkForce false;
 
   # Disable NixOS manual and such
-  documentation = {
-    enable = true;
-    man.enable = true;
-    dev.enable = false;
-    doc.enable = false;
-    nixos.enable = false;
-    info.enable = false;
-  };
+  documentation.enable = false;
 
   system.stateVersion = "26.05";
 }

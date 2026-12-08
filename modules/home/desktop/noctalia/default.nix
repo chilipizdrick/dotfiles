@@ -22,8 +22,8 @@
     widgetStyle=Breeze
     contrast=4
 
-    [Icons]
-    Theme=breeze-dark
+    # [Icons]
+    # Theme=breeze-dark
     EOF
     fi
   '';

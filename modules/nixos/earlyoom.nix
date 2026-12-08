@@ -1,7 +1,7 @@
 {
   services.earlyoom = {
     enable = true;
-    freeMemThreshold = 1;
+    freeMemThreshold = 3;
     enableNotifications = true;
   };
 
