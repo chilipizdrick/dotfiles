@@ -268,9 +268,9 @@ hl.bind(
 )
 hl.bind("SUPER + ALT + C", hl.dsp.exec_cmd("hyprpicker --autocopy"))
 hl.bind("SUPER + CTRL + B", hl.dsp.exec_cmd("noctalia msg bar-toggle default"))
-hl.bind("CTRL + SHIFT + D", hl.dsp.pass({ window = "class:^(discord)$" }))
-hl.bind("F9", hl.dsp.pass({ window = "class:^(com\\.obsproject\\.Studio)$" }))
-hl.bind("F10", hl.dsp.pass({ window = "class:^(com\\.obsproject\\.Studio)$" }))
+hl.bind("CTRL + SHIFT + D", hl.dsp.pass({ window = "class:^(com.discord.libdiscord)$" }))
+-- hl.bind("F9", hl.dsp.pass({ window = "class:^(com\\.obsproject\\.Studio)$" }))
+-- hl.bind("F10", hl.dsp.pass({ window = "class:^(com\\.obsproject\\.Studio)$" }))
 
 hl.bind("SUPER + ALT + H", function()
   hijacker_enabled = not hijacker_enabled

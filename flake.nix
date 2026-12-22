@@ -14,6 +14,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    happ-nix.url = "github:d4hl/happ-nix/release";
     hijacker.url = "github:chilipizdrick/hijacker";
     wroomer.url = "github:chilipizdrick/wroomer";
   };
