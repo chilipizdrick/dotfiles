@@ -15,7 +15,6 @@
     pkgs.hyperfine
     pkgs.jq
     pkgs.jujutsu
-    pkgs.neovim
     pkgs.ripgrep
     pkgs.socat
     pkgs.sops

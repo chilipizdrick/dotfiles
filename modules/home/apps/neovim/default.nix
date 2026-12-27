@@ -12,7 +12,7 @@
     pkgs.rustfmt
     pkgs.rust-analyzer
 
-    pkgs.vscode-langservers-extracted
+    pkgs.biome
 
     pkgs.taplo
 
