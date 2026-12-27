@@ -191,12 +191,23 @@ hl.bind("SUPER + W", hl.dsp.exec_cmd("noctalia msg panel-toggle wallpaper"))
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 hl.bind("SUPER + CTRL + S", hl.dsp.exec_cmd("noctalia msg screenshot-annotate"))
 
+local function focus_or_exec(class_pattern, cmd)
+  return function()
+    local win = hl.get_window("class:" .. class_pattern)
+    if win then
+      hl.dispatch(hl.dsp.focus({ window = win }))
+    else
+      hl.exec_cmd(cmd)
+    end
+  end
+end
+
 hl.bind("ALT + SPACE", hl.dsp.exec_cmd("noctalia msg panel-toggle launcher"))
 hl.bind("SUPER + V", hl.dsp.exec_cmd("noctalia msg panel-toggle clipboard"))
 hl.bind("SUPER + RETURN", hl.dsp.exec_cmd("alacritty"))
-hl.bind("SUPER + B", hl.dsp.exec_cmd("helium-browser"))
+hl.bind("SUPER + B", focus_or_exec("^helium$", "helium-browser"))
 hl.bind("SUPER + E", hl.dsp.exec_cmd("luciole"))
-hl.bind("SUPER + T", hl.dsp.exec_cmd("Telegram"))
+hl.bind("SUPER + T", focus_or_exec("^(org\\.telegram\\.desktop|TelegramDesktop)$", "Telegram"))
 
 hl.bind("SUPER + ALT + T", function()
   local border_size = hl.get_config("general.border_size")
@@ -219,9 +230,12 @@ end)
 
 hl.bind(
   "SUPER + S",
-  hl.dsp.exec_cmd("spotify --enable-features=UseOzonePlatform --ozone-platform=wayland")
+  focus_or_exec(
+    "^(?i)spotify$",
+    "spotify --enable-features=UseOzonePlatform --ozone-platform=wayland"
+  )
 )
-hl.bind("SUPER + D", hl.dsp.exec_cmd("discord-phoenix"))
+hl.bind("SUPER + D", focus_or_exec("^com\\.discord\\.libdiscord$", "discord-phoenix"))
 hl.bind(
   "SUPER + CTRL + C",
   hl.dsp.exec_cmd(
