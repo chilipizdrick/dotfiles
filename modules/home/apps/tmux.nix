@@ -23,7 +23,6 @@
       set -ga terminal-overrides ",*:Tc"
       set -ga terminal-features ",*:usstyle"
       set -g mouse on
-      set -g @catppuccin_flavor "mocha"
       set -g status-left ""
       set -g status-right ""
       set-window-option -g window-status-current-style none

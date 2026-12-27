@@ -21,7 +21,6 @@
     settings = {
       warn-dirty = false;
       auto-optimise-store = true;
-      keep-outputs = false;
       experimental-features = ["nix-command" "flakes"];
       trusted-users = ["alex"];
     };

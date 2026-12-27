@@ -1,8 +1,4 @@
-{
-  pkgs,
-  lib,
-  ...
-}: {
+{pkgs, ...}: {
   time.timeZone = "Europe/Moscow";
 
   programs.fish.enable = true;
@@ -18,8 +14,6 @@
 
   # Limit max size of systemd journal
   services.journald.settings.Journal.SystemMaxUse = "500M";
-
-  services.speechd.enable = lib.mkForce false;
 
   # Disable NixOS manual and such
   documentation.enable = false;

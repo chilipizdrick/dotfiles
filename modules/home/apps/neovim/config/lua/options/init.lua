@@ -24,7 +24,6 @@ vim.opt.listchars = { tab = "→ ", trail = "·", nbsp = "␣" }
 vim.opt.inccommand = "split"
 vim.opt.cursorline = true
 vim.opt.scrolloff = 10
-vim.opt.hlsearch = true
 vim.opt.termguicolors = true
 
 vim.g.rustaceanvim = {
@@ -41,7 +40,6 @@ vim.g.rustaceanvim = {
 
 -- Spelling
 vim.opt.spelllang = "en_us,ru_ru"
-vim.opt.spell = false
 
 -- Russian langmap
 local function escape(str)

@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{
   services.tailscale = {
     enable = true;
     useRoutingFeatures = "client";
@@ -10,6 +10,4 @@
       theme = "dark:nobg";
     };
   };
-
-  environment.systemPackages = [pkgs.tailscale];
 }

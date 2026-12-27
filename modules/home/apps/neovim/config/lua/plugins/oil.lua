@@ -12,8 +12,6 @@ return {
       },
       delete_to_trash = true,
       keymaps = {
-        ["\\"] = false,
-        ["<Bslash>"] = false,
         ["<C-h>"] = false,
         ["<C-l>"] = false,
       },

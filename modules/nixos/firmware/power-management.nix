@@ -5,9 +5,6 @@
   };
 
   systemd.sleep.settings.Sleep = {
-    AllowSuspend = true;
-    AllowHibernation = true;
-    AllowSuspendThenHibernate = true;
     AllowHybridSleep = false;
     HibernateDelaySec = "60min";
     HibernateOnACPower = false;

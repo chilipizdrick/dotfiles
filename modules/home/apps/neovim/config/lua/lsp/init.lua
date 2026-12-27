@@ -11,9 +11,7 @@ vim.lsp.config("*", {
 
 vim.lsp.config.tinymist = {
   settings = {
-    exportPdf = "never",
     outputPath = "$root/target/$name",
-    formatterMode = "typstyle",
   },
 }
 

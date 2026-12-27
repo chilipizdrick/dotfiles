@@ -6,9 +6,7 @@ end_of_line = lf
 insert_final_newline = true
 
 [*.{nix,css,lua,rasi,sh,kdb}]
-indent_style = space
 indent_size = 2
 
 [*.{js,py,kbd,qml}]
-indent_style = space
 indent_size = 4

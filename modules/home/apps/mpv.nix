@@ -10,7 +10,6 @@
 
   xdg.configFile."mpv/mpv.conf".text = ''
     ao=pipewire
-    audio-device=auto
     gpu-context=wayland
   '';
 }

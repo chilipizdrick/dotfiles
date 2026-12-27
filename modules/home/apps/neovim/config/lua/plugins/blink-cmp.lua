@@ -11,11 +11,9 @@ return {
 
     opts = {
       keymap = { preset = "super-tab" },
-      appearance = { nerd_font_variant = "mono" },
       completion = {
         documentation = {
           auto_show = true,
-          auto_show_delay_ms = 500,
         },
         menu = {
           draw = {
@@ -33,50 +31,12 @@ return {
           },
         },
       },
-
-      sources = {
-        default = {
-          "lsp",
-          "path",
-          "snippets",
-          "buffer",
-        },
-      },
-
-      fuzzy = { implementation = "prefer_rust_with_warning" },
     },
 
     opts_extend = { "sources.default" },
   },
   {
     "xzbdmw/colorful-menu.nvim",
-    config = function()
-      require("colorful-menu").setup({
-        ls = {
-          lua_ls = {
-            arguments_hl = "@comment",
-          },
-          ["rust-analyzer"] = {
-            extra_info_hl = "@comment",
-            align_type_to_right = true,
-            preserve_type_when_truncate = true,
-          },
-          clangd = {
-            extra_info_hl = "@comment",
-            align_type_to_right = true,
-            import_dot_hl = "@comment",
-            preserve_type_when_truncate = true,
-          },
-          -- basedpyright = {
-          --   extra_info_hl = "@comment",
-          -- },
-          fallback = true,
-          fallback_extra_info_hl = "@comment",
-          fallback_align_type_to_right = true,
-        },
-        fallback_highlight = "@variable",
-        max_width = 60,
-      })
-    end,
+    opts = {},
   },
 }

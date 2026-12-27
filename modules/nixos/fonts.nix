@@ -1,6 +1,5 @@
 {pkgs, ...}: {
   fonts = {
-    fontconfig.enable = true;
     fontDir.enable = true;
     enableDefaultPackages = true;
     packages = [

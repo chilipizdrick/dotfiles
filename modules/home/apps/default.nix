@@ -5,7 +5,6 @@
   ...
 }: {
   programs.carapace.enable = true;
-  programs.command-not-found.enable = false;
   programs.eza.enable = true;
   programs.fzf.enable = true;
   programs.prismlauncher.enable = true;

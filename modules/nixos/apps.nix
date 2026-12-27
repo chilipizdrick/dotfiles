@@ -1,6 +1,4 @@
 {pkgs, ...}: {
-  programs.command-not-found.enable = false;
-
   environment.systemPackages = [
     # pkgs.alejandra
     # pkgs.ffmpeg

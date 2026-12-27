@@ -10,13 +10,10 @@ hl.env("XCURSOR_SIZE", "20")
 
 hl.config({
   general = {
-    border_size = 1,
     gaps_in = { top = 5, bottom = 0, left = 5, right = 0 },
     gaps_out = 5,
     ["col.active_border"] = "rgba(ffffff88)",
     ["col.inactive_border"] = "rgba(55555555)",
-    resize_on_border = false,
-    layout = "dwindle",
   },
 
   dwindle = {
@@ -34,51 +31,31 @@ hl.config({
 
   decoration = {
     rounding = 15,
-    active_opacity = 1.0,
-    inactive_opacity = 1.0,
-    fullscreen_opacity = 1.0,
-    dim_inactive = false,
     dim_strength = 0.1,
 
     shadow = {
-      enabled = true,
       range = 20,
       render_power = 4,
       color = "rgba(00000066)",
     },
 
     blur = {
-      enabled = true,
       size = 4,
       passes = 4,
-      vibrancy = 0.1696,
-      new_optimizations = true,
-      ignore_opacity = true,
-      xray = false,
     },
   },
 
   input = {
     kb_layout = "us,ru",
-    kb_variant = "",
-    kb_model = "",
     kb_options = "grp:alt_shift_toggle",
-    kb_rules = "",
     repeat_rate = 50,
     repeat_delay = 300,
     numlock_by_default = true,
-    left_handed = false,
-    follow_mouse = 1,
-    float_switch_override_focus = 1,
 
     touchpad = {
       scroll_factor = 0.5,
-      disable_while_typing = true,
       natural_scroll = true,
-      clickfinger_behavior = false,
       middle_button_emulation = true,
-      tap_to_click = true,
-      drag_lock = 0,
     },
   },
 
@@ -90,7 +67,6 @@ hl.config({
     animate_mouse_windowdragging = true,
     key_press_enables_dpms = true,
     vrr = 1,
-    initial_workspace_tracking = 1,
     font_family = "monospace",
     enable_anr_dialog = false,
   },
@@ -105,9 +81,7 @@ hl.config({
   },
 
   binds = {
-    workspace_back_and_forth = false,
     allow_workspace_cycles = true,
-    pass_mouse_when_bound = false,
     scroll_event_delay = 10,
   },
 })

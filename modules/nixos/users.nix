@@ -18,7 +18,6 @@
       "scanner"
       "systemd-journal"
       "uinput"
-      "users"
       "video"
       "wheel"
       "wireshark"

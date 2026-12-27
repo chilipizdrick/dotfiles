@@ -2,10 +2,7 @@
   services.mpris-proxy.enable = true;
 
   home = {
-    username = "alex";
-    homeDirectory = "/home/alex";
     sessionPath = ["$HOME/.local/bin" "$HOME/.cargo/bin"];
+    stateVersion = "26.05";
   };
-
-  home.stateVersion = "26.05";
 }

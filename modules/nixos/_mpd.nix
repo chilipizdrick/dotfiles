@@ -7,21 +7,15 @@
     sticker_file                     "~/.local/share/mpd/sticker.sql"
 
     bind_to_address                  "127.0.0.1"
-    port                             "6600"
 
-    log_level                        "default"
     restore_paused                   "yes"
-    save_absolute_paths_in_playlists "no"
     auto_update                      "yes"
     auto_update_depth                "4"
     follow_outside_symlinks          "no"
     follow_inside_symlinks           "no"
 
     replaygain                       "auto"
-    replaygain_preamp                "0"
     replaygain_missing_preamp        "0"
-    replaygain_limit                 "yes"
-    volume_normalization             "no"
 
     filesystem_charset               "UTF-8"
     audio_buffer_size                "4096"

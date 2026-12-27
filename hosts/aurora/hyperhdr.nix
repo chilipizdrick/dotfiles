@@ -9,7 +9,6 @@
     wants = ["pipewire.service"];
 
     serviceConfig = {
-      Type = "simple";
       ExecStart = "${pkgs.hyperhdr}/bin/hyperhdr";
       Restart = "on-failure";
       RestartSec = "3s";

@@ -87,7 +87,6 @@ in {
     name = "Neovim";
     exec = "alacritty -e nvim %F";
     icon = "nvim";
-    terminal = false;
     noDisplay = true;
     mimeType = nvimTypes;
   };

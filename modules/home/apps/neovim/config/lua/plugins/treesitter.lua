@@ -5,8 +5,6 @@ return {
 
   lazy = false,
 
-  main = "nvim-treesitter",
-
   build = ":TSUpdate",
 
   init = function()

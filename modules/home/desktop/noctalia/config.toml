@@ -3,9 +3,6 @@ enable_overdrive = true
 enable_sounds = false
 spectrum_frame_rate = 120
 
-[bar]
-order = ["default"]
-
 [bar.default]
 background_opacity = 0.8
 capsule = true
@@ -26,7 +23,6 @@ end = [
   "session",
 ]
 font_weight = 600
-margin_edge = 0
 margin_ends = 0
 padding = 6
 radius = 0
@@ -35,39 +31,19 @@ start = ["launcher", "wallhaven", "clock", "media"]
 thickness = 30
 
 [[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
-enabled = true
 fill = "tertiary"
 id = "g2"
 members = ["volume", "input_volume"]
 opacity = 0.1
-padding = 6.0
 
 [[bar.default.capsule_group]]
-accordion = false
-accordion_direction = "end"
-enabled = true
 fill = "tertiary"
 id = "g1"
 members = ["ram", "cpu"]
 opacity = 0.1
-padding = 6.0
 
 [desktop_widgets]
 enabled = false
-schema_version = 2
-widget_order = []
-
-[desktop_widgets.grid]
-cell_size = 16
-major_interval = 4
-visible = true
-
-[desktop_widgets.widget]
-
-[hooks]
-started = ""
 
 [idle]
 behavior_order = [
@@ -80,13 +56,11 @@ behavior_order = [
 [idle.behavior."Lock & Suspend then Hibernate"]
 action = "command"
 command = "systemctl suspend-then-hibernate"
-enabled = true
 resume_command = "hyprctl dispatch 'hl.dsp.dpms({action = \"enable\"})'"
 timeout = 900.0
 
 [idle.behavior.lock]
 action = "lock"
-enabled = true
 timeout = 600.0
 
 [idle.behavior.lock-and-suspend]
@@ -118,7 +92,6 @@ transition = []
 
 [lockscreen_widgets]
 enabled = true
-schema_version = 2
 widget_order = [
   "lockscreen-login-box@Unknown-1",
   "lockscreen-login-box@WAYLAND-1",
@@ -137,8 +110,6 @@ widget_order = [
 
 [lockscreen_widgets.grid]
 cell_size = 32
-major_interval = 4
-visible = true
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
 box_height = 196.0
@@ -147,9 +118,6 @@ cx = 960.0
 cy = 961.0
 enabled = false
 output = "DP-3"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
@@ -174,9 +142,6 @@ box_width = 720.0
 cx = 960.0
 cy = 1020.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
@@ -203,7 +168,6 @@ cy = 418.0
 output = "Unknown-1"
 placement_height = 600.0
 placement_width = 800.0
-rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@Unknown-1".settings]
@@ -230,7 +194,6 @@ cy = 178.0
 output = "WAYLAND-1"
 placement_height = 360.0
 placement_width = 640.0
-rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@WAYLAND-1".settings]
@@ -257,7 +220,6 @@ cy = 864.5833740234375
 output = "eDP-1"
 placement_height = 1000.0
 placement_width = 1600.0
-rotation = 0.0
 type = "login_box"
 
 [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
@@ -282,9 +244,6 @@ box_width = 192.0
 cx = 960.0
 cy = 284.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
@@ -302,14 +261,9 @@ format = "{:%H\\n%M}"
 shadow = true
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-box_height = 0.0
-box_width = 0.0
 cx = 227.0
 cy = 985.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "media_player"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
@@ -324,9 +278,6 @@ box_width = 224.0
 cx = 1744.0
 cy = 975.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "weather"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
@@ -340,9 +291,6 @@ box_width = 192.0
 cx = 960.0
 cy = 444.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
@@ -361,9 +309,6 @@ box_width = 192.0
 cx = 960.0
 cy = 476.0
 output = "HDMI-A-1"
-placement_height = 0.0
-placement_width = 0.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
@@ -375,12 +320,9 @@ center_text = true
 format = "{:%d %b}"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000007]
-box_height = 0.0
-box_width = 0.0
 cx = 195.0
 cy = 858.0
 output = "eDP-1"
-rotation = 0.0
 type = "media_player"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000007.settings]
@@ -395,7 +337,6 @@ box_width = 224.0
 cx = 1392.0
 cy = 848.0
 output = "eDP-1"
-rotation = 0.0
 type = "weather"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000008.settings]
@@ -411,7 +352,6 @@ cy = 450.0001220703125
 output = "eDP-1"
 placement_height = 1000.0
 placement_width = 1600.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000009.settings]
@@ -429,7 +369,6 @@ cy = 483.33331298828125
 output = "eDP-1"
 placement_height = 1000.0
 placement_width = 1600.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000010.settings]
@@ -447,7 +386,6 @@ cy = 306.0000915527344
 output = "eDP-1"
 placement_height = 1000.0
 placement_width = 1600.0
-rotation = 0.0
 type = "clock"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000011.settings]
@@ -461,7 +399,6 @@ box_width = 704.0
 cx = 768.0
 cy = 832.0
 output = "eDP-1"
-rotation = 0.0
 type = "audio_visualizer"
 
 [lockscreen_widgets.widget.lockscreen-widget-0000000000000012.settings]
@@ -495,12 +432,10 @@ auto_update = "none"
 enabled = ["noctalia/wallhaven"]
 
 [[plugins.source]]
-kind = "git"
 name = "official"
 
 [[plugins.source]]
 enabled = false
-kind = "git"
 name = "community"
 
 [shell]
@@ -511,9 +446,6 @@ polkit_agent = true
 screen_time_enabled = true
 settings_window_translucent = true
 show_close_buttons = false
-
-[shell.greeter_sync]
-auto_sync = false
 
 [shell.launcher]
 categories = false
@@ -535,48 +467,28 @@ pipe_command = "~/scripts/paste-screenshot-into-typst-file.sh"
 
 [[shell.session.actions]]
 action = "lock"
-countdown_seconds = 0.0
-enabled = true
 shortcut = "l"
-variant = "default"
 
 [[shell.session.actions]]
 action = "logout"
-countdown_seconds = 0.0
-enabled = true
 shortcut = "g"
-variant = "default"
 
 [[shell.session.actions]]
 action = "lock_and_suspend"
-countdown_seconds = 0.0
-enabled = true
 shortcut = "p"
-variant = "default"
 
 [[shell.session.actions]]
 action = "reboot"
-countdown_seconds = 0.0
-enabled = true
 shortcut = "r"
-variant = "default"
 
 [[shell.session.actions]]
 action = "shutdown"
-countdown_seconds = 0.0
-enabled = true
 shortcut = "s"
 variant = "destructive"
 
-[system.monitor]
-gpu_poll_seconds = 5
-
 [theme]
-builtin = "Noctalia"
 community_palette = "Tokyo Night Storm"
-mode = "dark"
 source = "wallpaper"
-wallpaper_scheme = "m3-content"
 
 [theme.templates]
 builtin_ids = ["gtk3", "gtk4", "kcolorscheme", "luciole"]

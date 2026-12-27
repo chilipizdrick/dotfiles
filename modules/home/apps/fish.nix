@@ -22,6 +22,4 @@
       abbr -a nsn --set-cursor "nix shell nixpkgs#% -c fish"
     '';
   };
-
-  home.shell.enableFishIntegration = true;
 }
